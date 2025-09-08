@@ -55,7 +55,7 @@ export const Cards = () => {
     <Scroll html>
       <div className="w-screen">
         <Section opacity={opacityFirstSection}>
-          <h1 className="font-poller text-2xl">Hello, I'm Kio</h1>
+          <h1 className="font-poller text-2xl">Hello, I'm Momo</h1>
           <p className="text-neutral-500">Here's a glimpse of my life and me</p>
           <p className="mt-3 text-lg">I know:</p>
           <ul className="leading-9">
